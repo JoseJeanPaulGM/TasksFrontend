@@ -27,7 +27,7 @@ import type {
     <!-- Dona -->
     <div class="col-md-4">
       <div class="card"><div class="card-body">
-        <h6 class="mb-2">Composición (dona)</h6>
+        <h6 class="mb-2"></h6>
         <apx-chart [series]="donutSeries" [chart]="donutChart" [labels]="donutLabels" [legend]="legend" [responsive]="donutResponsive"></apx-chart>
       </div></div>
     </div>

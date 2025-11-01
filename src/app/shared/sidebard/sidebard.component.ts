@@ -14,8 +14,7 @@ import { RouterLink } from '@angular/router';
     </div>
     <ul class="list-unstyled p-2">
       <li><a routerLink="/tasks" class="nav-link"><i class="bi bi-list-task me-2"></i>Tareas</a></li>
-      <!-- Si en el futuro separas estadísticas en página aparte:
-      <li><a routerLink="/stats" class="nav-link"><i class="bi bi-bar-chart me-2"></i>Estadísticas</a></li> -->
+     
       <li><a routerLink="/login" class="nav-link"><i class="bi bi-box-arrow-right me-2"></i>Salir</a></li>
     </ul>
   </div>
